@@ -18,6 +18,7 @@ La aplicación garantiza **operación local permanente**, **trazabilidad total**
 ---
 
 **Objetivo General**
+---
 Digitalizar y centralizar el proceso de reservas, check-in/out y consumos en hoteles multi-sede, asegurando eficiencia operativa, control financiero y satisfacción del cliente mediante una interfaz clara, segura y funcional.
 
 ---
@@ -35,15 +36,18 @@ Digitalizar y centralizar el proceso de reservas, check-in/out y consumos en hot
 ---
 
 **Documentación del Proyecto (SRS)**
+---
 Toda la documentación formal del sistema, incluyendo la **Especificación de Requisitos de Software (SRS)**, **diagramas UML** (clases, contexto, secuencia), **historias de usuario** y **análisis de requerimientos**, está disponible en el documento oficial del proyecto.
 
 ---
 
 **Autor**
+---
 **Juan David Acosta Urbano**
 
 ---
 
 **Información del Curso**
+---
 **Materia:** Ingeniería de Requisitos  
 **Período Académico:** 2025-02
